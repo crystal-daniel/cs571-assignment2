@@ -1,7 +1,13 @@
 package src;
 
 public interface ExprVisitor<R> {
-    /*
-     * Part 2: Implement the visitor pattern for expressions
-     */
+    R visitPlusExpr(PlusExpr e);
+
+    R visitMinusExpr(MinusExpr e);
+
+    R visitTimesExpr(TimesExpr e);
+
+    R visitDivExpr(DivExpr e);
+
+    R visitFloatExpr(FloatExpr e);
 }
